@@ -13,7 +13,7 @@ class UI {
 
     var html = `
       <tr>
-        <td><img src="img/${course.image}" width="175"/></td>
+        <td><img src="${course.image}" width="175"/></td>
         <td>${course.title}</td>
         <td>${course.instructor}</td>
         <td><a href="#" data-id="${course.courseId}" class="btn btn-danger btn-sm delete">Delete</a></td>
